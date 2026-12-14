@@ -106,7 +106,7 @@ defineOptions({
   }
 })
 
-const QIAO_CNT = 9
+const QIAO_CNT = 10
 const qiao = ref(QIAO_CNT)
 const random_qiao = () => {
   qiao.value = Math.floor(Math.random() * QIAO_CNT) + 1
